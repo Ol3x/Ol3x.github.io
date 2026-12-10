@@ -1,0 +1,95 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222222;
+  background: #ffffff;
+  font-size: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  line-height: 1.6;
+}
+
+main {
+  width: min(100% - 48px, 900px);
+  margin: 0 auto;
+  padding: 48px 0 64px;
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-size: 2.4rem;
+  font-weight: 500;
+}
+
+h2 {
+  margin: 0 0 24px;
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+
+h3 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+a {
+  color: #1769aa;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.bio {
+  flex: 1;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.publications {
+  margin-top: 40px;
+}
+
+.publication {
+  padding: 16px 0;
+}
+
+.publication p {
+  margin: 4px 0;
+}
+
+.publication .links {
+  margin-top: 8px;
+}
+
+@media (max-width: 600px) {
+  main {
+    padding-top: 24px;
+  }
+
+  .profile {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
